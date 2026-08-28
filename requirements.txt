@@ -1,0 +1,3 @@
+# Emre Tool PrivCheck has no external dependencies.
+# It relies only on the Python 3 standard library
+# (os, stat, pwd, grp, subprocess, platform, argparse, json, csv).
